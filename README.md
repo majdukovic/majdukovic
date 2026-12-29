@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Mate Ajduković 👋</h1>
 
 <p align="center">
-  <b>Senior Software QA Engineer · Founder · Mobile Test Automation</b><br>
-  10+ years shipping quality across telecom, betting, fintech, and health & fitness — now building my own apps end to end.
+  <b>AI Quality &amp; Evaluation · Senior QA Automation Engineer · Founder</b><br>
+  11+ years testing software in telecom, betting, fintech, and health. Now working on AI quality and learning to become a Forward Deployed Engineer.
 </p>
 
 <p align="center">
@@ -19,9 +19,11 @@
 
 ### 🚀 About me
 
-I'm a detail-oriented QA engineer with a decade of experience in software testing and a deep knowledge of QA processes and methodologies. I started in **manual and automated testing**, grew into **lead and release-train roles**, and now ship complete mobile products as a **solo founder** — design, code, test harness, CI, and store launch.
+I'm a QA engineer who moved from **manual and automated testing** into **lead and release-train roles**, and then into shipping my own mobile apps: design, code, tests, CI, and store launch. Now I'm applying that testing background to AI: finding where a model's output goes wrong, measuring how often, and catching it before users do.
 
-- 🔭 **Currently:** Founder @ **Breeze** — building & shipping a calm/anxiety-relief app for iOS + Android
+- 🤖 **Working on:** AI quality and evaluation, including LLM output evaluation, failure analysis, and checking AI-generated work against evidence
+- 🎯 **Learning:** to become a **Forward Deployed Engineer**, working directly with customers to get AI systems running reliably in production
+- 🔭 **Building:** three apps live on iOS + Android (Breeze, Fawna, Lunara), plus **QA Patrol**, my fractional QA service
 - 🧰 **Specialty:** mobile test automation (Appium, Maestro), CI quality gates, and AI-assisted development
 - 🌍 **Domains:** telecommunications · betting · fintech · health & fitness
 - 🎓 MSc & BSc, Electronics & Computer Engineering — University of Split
@@ -32,12 +34,10 @@ I'm a detail-oriented QA engineer with a decade of experience in software testin
 ### 📊 Commit history
 
 <div align="center">
-  <a href="https://commit-history.com/majdukovic">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/majdukovic?theme=dark" />
-      <img alt="majdukovic's commit history" src="https://commit-history.com/embed/majdukovic" />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/commit-history-dark.svg" />
+    <img alt="Running total of majdukovic's GitHub contributions since January 2026" src="assets/commit-history-light.svg" />
+  </picture>
 </div>
 
 ---
@@ -89,14 +89,31 @@ I'm a detail-oriented QA engineer with a decade of experience in software testin
 
 ### 💡 What I'm building
 
-**🌬️ Breeze — Calm Anxiety &amp; Panic** *(Founder · 2026 – present)*
-A free anxiety & panic-relief app with guided breathing, CBT thought records, calming meditations, mood tracking, and a journal.
+#### 🤖 AI quality & evaluation
 
-- Designed, engineered, and shipped **iOS + Android** solo — from first commit to public **App Store & Google Play** launch
-- Architected a **TypeScript / React Native + Expo** codebase across 20 screens, an Anchor panic-attack flow, and an iOS home-screen widget
-- Built a **regression-grade QA harness** (Jest unit tests + Maestro E2E smoke & regression) wired into **GitHub Actions CI** for daily releases
-- Stood up the full production stack: **PostHog, Sentry, Supabase, RevenueCat** (3 live tiers), Apple/Google Sign-In, EAS release automation
-- Shipped **i18n for 6 locales** (EN, DE, ES, FR, IT, HR) on i18next
+**[evidence-architecture-map](https://github.com/majdukovic/evidence-architecture-map)** · *open-source Claude Code plugin*<br>
+AI agents map a codebase, and every claim links to the line of code that proves it. Separate agents check each draft claim against the code, and anything unconfirmed is left out. In spot-checks of 90 claims across three example systems, 82 were correct, 8 had minor issues, and none were wrong.
+
+**[job-radar](https://github.com/majdukovic/job-radar)** · *LLM pipeline with an evaluation plan*<br>
+Uses Claude to read job ads and work out which "remote" roles are really open to a given region. The evaluation design is documented next to the code: success criteria set up front, a failure taxonomy, dataset rules, and a plan for calibrating LLM judges against human labels.
+
+**Currently studying:** *AI Evals for Engineers* (O'Reilly). Completed *AI Evaluations for Product Leaders and AI PMs* (LinkedIn Learning, 2026).
+
+#### 📱 My apps
+
+| App | What it does | Get it |
+|-----|--------------|--------|
+| **🌬️ Breeze** | Panic attack and anxiety support: guided breathing, grounding, CBT-style thought records, and calming games | [App Store](https://apps.apple.com/app/id6764782176) · [Google Play](https://play.google.com/store/apps/details?id=app.breeze.calm) |
+| **🥗 Fawna** | Food diary for women, with optional guidance for each life stage | [App Store](https://apps.apple.com/app/id6786307466) · [Google Play](https://play.google.com/store/apps/details?id=app.fawna.nutrition) |
+| **🌙 Lunara** | Cycle-syncing planner that turns each phase into a simple daily plan | [App Store](https://apps.apple.com/app/id6823740963) · [Google Play](https://play.google.com/store/apps/details?id=app.lunara.android) |
+
+I build, test, and release all three myself. Breeze is React Native + Expo in nine languages, with 200+ Jest tests and 66 Maestro end-to-end flows in GitHub Actions. Fawna and Lunara are native: SwiftUI on iOS and Jetpack Compose on Android.
+
+#### 🧪 QA tools & teaching
+
+- **[FrontRow](https://github.com/majdukovic/frontrow)**: an open-source ticketing app made for practising mobile test automation with Maestro, Appium, Espresso, and XCUITest
+- **[Maestro course exercises](https://github.com/majdukovic/maestro-course-frontrow)**: code for the course I'm creating, from a first flow to CI, including letting an AI agent write a test
+- **[QA Patrol](https://qapatrol.com)**: fractional QA for small app teams, covering test strategy, automation, and release readiness
 
 ---
 
